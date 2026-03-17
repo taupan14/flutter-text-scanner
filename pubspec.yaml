@@ -1,0 +1,64 @@
+name: ocr_scanner_app
+description: OCR Scanner Application with Activation Code
+publish_to: "none"
+version: 1.0.0+2
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.3.4
+
+  # OCR & Camera
+  google_mlkit_text_recognition: ^0.15.0
+  google_mlkit_commons: ^0.11.0
+  camera: ^0.11.3
+  image_picker: ^1.2.1
+  image: ^4.1.7 # ✅ ADDED: For image preprocessing
+
+  # State Management
+  provider: ^6.1.1
+
+  # Local Storage
+  shared_preferences: ^2.5.4
+
+  # Excel Export
+  excel: ^4.0.2
+
+  # Email
+  url_launcher: ^6.3.2
+
+  # File Handling
+  path_provider: ^2.1.2
+  permission_handler: ^11.2.0
+
+  # UI
+  intl: ^0.19.0
+  fluttertoast: ^8.2.8
+  audioplayers: ^5.2.1
+
+  # Device Info
+  device_info_plus: ^12.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^3.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/scan.png"
+  adaptive_icon_background: "#2196F3"
+  adaptive_icon_foreground: "assets/icon/scan.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/icon/
